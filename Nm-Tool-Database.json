@@ -1000,6 +1000,14 @@
         "BinSizeKB": 768
     },
     {
+        "PartCode": "GB350 \r\n38770 - K0Z-J01",
+        "EcmId": "01052B0701",
+        "StartOffset": "auto",
+        "ChecksumOffset": "auto",
+        "Category": "Keihin",
+        "BinSizeKB": 768
+    },
+    {
         "PartCode": "ADV350 \r\n38770 - K2L-T01",
         "EcmId": "0104350D01",
         "StartOffset": "auto",
